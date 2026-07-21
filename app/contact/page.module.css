@@ -1,0 +1,32 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  padding-block: 5rem;
+  align-items: start;
+}
+
+@media (max-width: 700px) {
+  .layout { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+
+.info {
+  position: sticky;
+  top: calc(var(--nav-h) + 2rem);
+}
+
+.email {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--accent);
+  transition: opacity 0.2s;
+}
+.email:hover { opacity: 0.75; }
+
+.formWrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 2rem;
+}

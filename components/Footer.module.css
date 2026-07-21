@@ -1,0 +1,30 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding-block: 2rem;
+  margin-top: 5rem;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.copy {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.social {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+.social:hover { color: var(--accent); }
