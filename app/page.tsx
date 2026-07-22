@@ -11,7 +11,8 @@ export default function HomePage() {
       <section className={styles.hero} aria-label="Hero">
         <div className={styles.heroContent}>
           <p className={styles.eyebrow}>Portfolio</p>
-          <h1 className={styles.headline}>{siteConfig.tagline}</h1>
+          <h1 className={styles.headline}>Project Manager</h1>
+          <p className={styles.subTitle}>Civil Engineer</p>
           <p className={styles.sub}>{siteConfig.description}</p>
           <div className={styles.heroCta}>
             <Link href="/projects" className="btn btn-primary">

@@ -33,8 +33,16 @@
   font-weight: 800;
   letter-spacing: -0.035em;
   line-height: 1.08;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.4rem;
   color: #fff;
+}
+
+.subTitle {
+  font-size: clamp(1rem, 2.2vw, 1.4rem);
+  font-weight: 400;
+  color: rgba(232, 232, 240, 0.55);
+  letter-spacing: 0.01em;
+  margin-bottom: 1.5rem;
 }
 
 .sub {
