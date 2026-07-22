@@ -1,7 +1,7 @@
 import type { SiteConfig } from "@/lib/types";
 
 export const siteConfig: SiteConfig = {
-  name: "Your Name",
+  name: "Omid Saberi",
   tagline: "Building things for the web.",
   description:
     "A developer focused on creating clean, fast, and meaningful digital experiences.",
