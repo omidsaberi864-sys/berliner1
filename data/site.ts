@@ -2,12 +2,11 @@ import type { SiteConfig } from "@/lib/types";
 
 export const siteConfig: SiteConfig = {
   name: "Omid Saberi",
-  tagline: "Building things for the web.",
+  tagline: "Civil Engineer & Project Manager",
   description:
-    "A developer focused on creating clean, fast, and meaningful digital experiences.",
-  email: "hello@example.com",
-  github: "https://github.com/yourusername",
-  linkedin: "https://linkedin.com/in/yourusername",
+    "7+ years of experience delivering large-scale construction and infrastructure projects — from mass housing to urban metro systems.",
+  email: "omidsaberi864@gmail.com",
+  linkedin: "https://www.linkedin.com/in/omid-saberi-5a6315411",
   nav: [
     { label: "Home", href: "/" },
     { label: "Projects", href: "/projects" },

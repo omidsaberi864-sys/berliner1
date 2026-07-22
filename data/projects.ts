@@ -2,31 +2,27 @@ import type { Project } from "@/lib/types";
 
 export const projects: Project[] = [
   {
-    id: "project-one",
-    title: "Project One",
+    id: "golbahar-residential",
+    title: "Golbahar Satellite City — 3,700-Unit Residential Development",
     description:
-      "A short description of what this project does and the problem it solves.",
-    tags: ["Next.js", "TypeScript", "CSS"],
-    url: "https://example.com",
-    github: "https://github.com/yourusername/project-one",
+      "Served as Project Manager and Senior Construction Supervisor for one of the largest mass housing developments in the region. Coordinated contractors, consultants, and government bodies across the full project lifecycle — from structural design through final handover.",
+    tags: ["Mass Housing", "Project Management", "Concrete Structures", "Steel Structures", "Government Coordination"],
     featured: true,
   },
   {
-    id: "project-two",
-    title: "Project Two",
+    id: "mashhad-metro",
+    title: "Mashhad Metro Lines 3 & 4",
     description:
-      "Another great project with a meaningful description that explains its purpose.",
-    tags: ["React", "Node.js", "PostgreSQL"],
-    github: "https://github.com/yourusername/project-two",
+      "Construction Supervisor for urban metro infrastructure in one of Iran's busiest cities. Responsible for quality control, safety compliance, and on-site coordination across complex underground and elevated sections in a live urban environment.",
+    tags: ["Urban Infrastructure", "Metro Systems", "Quality Control", "Civil Supervision"],
     featured: true,
   },
   {
-    id: "project-three",
-    title: "Project Three",
+    id: "mashhad-municipality",
+    title: "Municipality of Mashhad — Civil Engineering Projects",
     description:
-      "A lightweight tool built to solve a specific problem efficiently.",
-    tags: ["Python", "API", "CLI"],
-    url: "https://example.com/project-three",
+      "Over 7 years of collaboration with the Municipality of Mashhad on a wide range of structural and infrastructure projects. Expertise applied in scheduling, budgeting, safety management, and technical supervision across multiple simultaneous developments.",
+    tags: ["Municipal Projects", "Structural Engineering", "Project Scheduling", "Budget Management"],
     featured: false,
   },
 ];

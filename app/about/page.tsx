@@ -3,33 +3,100 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Learn more about who I am and what I do.",
+  description:
+    "Civil Engineer with 7+ years of experience in mass housing and urban infrastructure.",
 };
+
+const civilSkills = [
+  "Mass Housing Development",
+  "Steel & Concrete Structures",
+  "Quality Control & Safety",
+  "Project Scheduling",
+  "Urban Infrastructure",
+  "Municipal Coordination",
+  "Structural Design",
+  "Budget Management",
+];
+
+const itSkills = [
+  "AutoCAD / Civil 3D",
+  "Tekla Structures",
+  "ETABS / SAP2000",
+  "Primavera P6",
+  "MS Project",
+  "Revit / BIM",
+  "Excel & Data Analysis",
+  "MS Office Suite",
+];
+
+const languages = [
+  { lang: "Persian", level: "Native" },
+  { lang: "English", level: "Fluent" },
+  { lang: "German", level: "Fluent" },
+  { lang: "Turkish", level: "Fluent" },
+];
 
 export default function AboutPage() {
   return (
     <div className="container">
       <div className={styles.content}>
+
+        {/* ── Bio ─────────────────────────────────── */}
         <h1 className="section-title">About Me</h1>
         <div className={styles.body}>
           <p>
-            Hi, I&apos;m <strong>Your Name</strong> — a developer passionate about building
-            clean, performant web experiences. I work across the stack and care deeply
-            about the details.
+            I&apos;m a <strong>Civil Engineer</strong> with more than 7 years of
+            practical experience working with the{" "}
+            <strong>Municipality of Mashhad</strong>. As a registered member of
+            the Iranian Construction Engineering Organization, I&apos;ve spent most
+            of my career managing large-scale construction projects,
+            particularly in mass housing and structural engineering.
           </p>
           <p>
-            I believe great software is invisible: it just works, feels right, and
-            gets out of the user&apos;s way.
+            My main expertise is in managing mass housing developments from
+            start to finish — involving both design and execution of steel and
+            concrete structures, always focusing on delivering on time, within
+            budget, and to a high standard of quality and safety.
           </p>
-          <h2>Skills</h2>
+          <p>
+            Right now, I&apos;m looking for new opportunities to collaborate with
+            private construction companies, development firms, or governmental
+            organizations. Whether it&apos;s managing large housing projects or
+            contributing to major infrastructure developments, I&apos;m eager to
+            bring my hands-on experience to a dynamic team.
+          </p>
+
+          {/* ── Education ───────────────────────────── */}
+          <h2>Education</h2>
+          <p>
+            🎓 <strong>Master&apos;s Degree</strong> — Civil Engineering
+          </p>
+
+          {/* ── Civil Engineering Skills ────────────── */}
+          <h2>Civil Engineering</h2>
           <ul className={styles.skills}>
-            {["TypeScript", "React / Next.js", "Node.js", "CSS", "PostgreSQL", "Docker"].map(
-              (skill) => (
-                <li key={skill} className="tag">
-                  {skill}
-                </li>
-              )
-            )}
+            {civilSkills.map((s) => (
+              <li key={s} className="tag">{s}</li>
+            ))}
+          </ul>
+
+          {/* ── IT & Software Skills ────────────────── */}
+          <h2>Software & Tools</h2>
+          <ul className={styles.skills}>
+            {itSkills.map((s) => (
+              <li key={s} className={`tag ${styles.tagIt}`}>{s}</li>
+            ))}
+          </ul>
+
+          {/* ── Languages ───────────────────────────── */}
+          <h2>Languages</h2>
+          <ul className={styles.languages}>
+            {languages.map(({ lang, level }) => (
+              <li key={lang} className={styles.langItem}>
+                <span className={styles.langName}>{lang}</span>
+                <span className={styles.langLevel}>{level}</span>
+              </li>
+            ))}
           </ul>
         </div>
       </div>

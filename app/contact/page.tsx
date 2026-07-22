@@ -15,7 +15,7 @@ export default function ContactPage() {
         <div className={styles.info}>
           <h1 className="section-title">Get in Touch</h1>
           <p className="section-sub" style={{ marginTop: "0.75rem" }}>
-            Have a project in mind or just want to say hello? I&apos;d love to hear from you.
+            Looking to collaborate on construction, infrastructure, or development projects? I&apos;d love to connect.
           </p>
           <a href={`mailto:${siteConfig.email}`} className={styles.email}>
             {siteConfig.email}
