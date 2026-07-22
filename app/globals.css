@@ -28,23 +28,32 @@ body {
   color: var(--text);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-
-  /* Full-site background image */
   background-color: var(--bg);
-  background-image: url('/banner.jpg');
-  background-size: cover;
-  background-position: center top;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
 }
 
-/* Dark overlay on top of background — keeps everything readable */
+/*
+  Full-site background — uses a fixed pseudo-element so it works
+  on iOS Safari (which ignores background-attachment: fixed on body).
+*/
 body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background: rgba(8, 8, 14, 0.82);
+  z-index: -2;
+  background-image: url('/banner.jpg');
+  background-size: cover;
+  background-position: center 20%;  /* moved up from center top */
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Dark overlay — sits on top of the bg image */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
   z-index: -1;
+  background: rgba(8, 8, 14, 0.80);
   pointer-events: none;
 }
 
