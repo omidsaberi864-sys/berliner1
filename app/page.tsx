@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/data/site";
 import { featuredProjects } from "@/data/projects";
@@ -8,22 +7,8 @@ import styles from "./page.module.css";
 export default function HomePage() {
   return (
     <>
-      {/* ── Full-screen Hero ─────────────────────────────── */}
+      {/* ── Hero ─────────────────────────────────────────── */}
       <section className={styles.hero} aria-label="Hero">
-        {/* Landscape banner image */}
-        <Image
-          src="/banner.jpg"
-          alt="Omid Saberi"
-          fill
-          priority
-          sizes="100vw"
-          className={styles.bannerImg}
-        />
-
-        {/* Dark gradient overlay */}
-        <div className={styles.overlay} aria-hidden="true" />
-
-        {/* Hero text */}
         <div className={styles.heroContent}>
           <p className={styles.eyebrow}>Portfolio</p>
           <h1 className={styles.headline}>{siteConfig.tagline}</h1>

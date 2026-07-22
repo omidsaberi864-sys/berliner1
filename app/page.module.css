@@ -1,4 +1,4 @@
-/* ── Full-screen hero with landscape banner ───────────────── */
+/* ── Hero \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */
 .hero {
   position: relative;
   width: 100%;
@@ -6,33 +6,12 @@
   min-height: 600px;
   display: flex;
   align-items: flex-end;
-  overflow: hidden;
 }
 
-/* Banner image */
-.bannerImg {
-  object-fit: cover;
-  object-position: center top;
-  z-index: 0;
-}
-
-/* Dark gradient overlay — bottom to top */
-.overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    to top,
-    rgba(10, 10, 15, 0.92) 0%,
-    rgba(10, 10, 15, 0.45) 45%,
-    rgba(10, 10, 15, 0.10) 100%
-  );
-}
-
-/* Hero text — sits above overlay */
+/* Hero text */
 .heroContent {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   padding-bottom: 5rem;
   padding-inline: 2rem;
   max-width: var(--max-w);
@@ -60,7 +39,7 @@
 
 .sub {
   font-size: clamp(1rem, 2vw, 1.15rem);
-  color: rgba(232, 232, 240, 0.75);
+  color: rgba(232, 232, 240, 0.78);
   line-height: 1.75;
   margin-bottom: 2.25rem;
   max-width: 500px;
@@ -72,7 +51,7 @@
   flex-wrap: wrap;
 }
 
-/* ── Featured Projects ──────────────────────────────────── */
+/* ── Featured Projects \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */
 .featured {
   padding-block: 5rem;
   border-top: 1px solid var(--border);
@@ -100,7 +79,7 @@
   gap: 1.25rem;
 }
 
-/* ── Mobile ───────────────────────────────────────────────── */
+/* ── Mobile \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */
 @media (max-width: 640px) {
   .heroContent { padding-bottom: 3.5rem; padding-inline: 1.25rem; }
   .hero { height: 100svh; }
