@@ -9,27 +9,33 @@ export default function HomePage() {
   return (
     <>
       {/* ── Hero ─────────────────────────────────────────── */}
-      <section className={styles.hero} aria-label="Hero">
-        {/* Banner image — drop your image in /public/banner.jpg */}
-        {/* <Image
-          src="/banner.jpg"
-          alt="Banner"
-          fill
-          priority
-          className={styles.heroBanner}
-        /> */}
+      <section aria-label="Hero">
+        <div className={`container ${styles.hero}`}>
+          {/* Left: text */}
+          <div className={styles.heroContent}>
+            <p className={styles.eyebrow}>Welcome</p>
+            <h1 className={styles.headline}>{siteConfig.tagline}</h1>
+            <p className={styles.sub}>{siteConfig.description}</p>
+            <div className={styles.heroCta}>
+              <Link href="/projects" className="btn btn-primary">
+                View Projects →
+              </Link>
+              <Link href="/contact" className="btn btn-outline">
+                Get in Touch
+              </Link>
+            </div>
+          </div>
 
-        <div className={`container ${styles.heroContent}`}>
-          <p className={styles.eyebrow}>Welcome</p>
-          <h1 className={styles.headline}>{siteConfig.tagline}</h1>
-          <p className={styles.sub}>{siteConfig.description}</p>
-          <div className={styles.heroCta}>
-            <Link href="/projects" className="btn btn-primary">
-              View Projects →
-            </Link>
-            <Link href="/contact" className="btn btn-outline">
-              Get in Touch
-            </Link>
+          {/* Right: banner portrait */}
+          <div className={styles.bannerWrap}>
+            <Image
+              src="/banner.jpg"
+              alt="Profile banner"
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className={styles.bannerImg}
+            />
           </div>
         </div>
       </section>
