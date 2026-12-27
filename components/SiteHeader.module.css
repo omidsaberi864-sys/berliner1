@@ -14,6 +14,6 @@
  .inner { display: grid; min-height: 0; grid-template-columns: 1fr auto; gap: 0 .5rem; padding: .8rem 1.25rem .35rem; }
  .name { grid-column: 1; grid-row: 1; }
  .languages { grid-column: 2; grid-row: 1; }
- .nav { grid-column: 1 / -1; grid-row: 2; margin: .4rem 0 0; justify-content: space-between; gap: .3rem; }
+ .nav { grid-column: 1 / -1; grid-row: 2; margin: .4rem 0 0; justify-content: space-between; gap: .55rem; flex-wrap: wrap; }
  .nav a { padding-block: .4rem; font-size: .8rem; }
 }

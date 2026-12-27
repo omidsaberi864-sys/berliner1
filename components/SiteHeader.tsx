@@ -10,8 +10,8 @@ export default function SiteHeader({ locale = "en" }: { locale?: "en" | "de" }) 
   const germanPath = englishPath === "/" ? "/de" : "/de" + englishPath;
   const prefix = locale === "de" ? "/de" : "";
   const nav = locale === "de"
-    ? [["Startseite", "/"], ["Über mich", "/about"], ["Projekte", "/projects"], ["Kontakt", "/contact"]]
-    : [["Home", "/"], ["About", "/about"], ["Projects", "/projects"], ["Contact", "/contact"]];
+    ? [["Startseite", "/"], ["Über mich", "/about"], ["Projekte", "/projects"], ["Remote-Projekte", "/remote-project"], ["Kontakt", "/contact"]]
+    : [["Home", "/"], ["About", "/about"], ["Projects", "/projects"], ["Remote services", "/remote-project"], ["Contact", "/contact"]];
   return (
     <header className={styles.header} aria-label={locale === "de" ? "Seitenkopf" : "Site header"}>
       <div className={styles.inner}>

@@ -13,6 +13,7 @@ const content = {
     contact: "Get in touch",
     about: "About me",
     cv: "Download CV (German)",
+    remote: "Request a remote project",
     portrait: "Professional portrait of Omid Saberi",
     stats: [
       ["7+", "Years of professional experience"],
@@ -37,6 +38,7 @@ const content = {
     contact: "Kontakt aufnehmen",
     about: "Über mich",
     cv: "Lebenslauf herunterladen",
+    remote: "Remote-Projekt anfragen",
     portrait: "Professionelles Porträt von Omid Saberi",
     stats: [
       ["7+", "Jahre Berufserfahrung"],
@@ -70,9 +72,10 @@ export default function PortfolioHome({ locale }: { locale: "en" | "de" }) {
             <p className={styles.intro}>{t.intro}</p>
             <div className={styles.heroCta}>
               <a href="/Omid_Saberi_CV_mit_Foto_Rahmen.pdf" download className={styles.primary}>{t.cv}<span aria-hidden="true">↓</span></a>
-              <Link href={prefix + "/projects"} className={styles.secondary}>{t.projects}<span aria-hidden="true">↗</span></Link>
+              <Link href={prefix + "/remote-project"} className={styles.secondary}>{t.remote}<span aria-hidden="true">↗</span></Link>
             </div>
             <div className={styles.detailLinks}>
+              <Link href={prefix + "/projects"}>{t.projects} <span aria-hidden="true">→</span></Link>
               <Link href={prefix + "/about"}>{t.about} <span aria-hidden="true">→</span></Link>
               <Link href={prefix + "/contact"}>{t.contact} <span aria-hidden="true">→</span></Link>
             </div>
