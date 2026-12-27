@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 };
 
 const civilSkills = [
-  "Großwohnungsbau",
+  "Große Wohnungsbauprojekte",
   "Stahl- und Betonbau",
   "Qualitätskontrolle und Arbeitssicherheit",
   "Terminplanung",
   "Städtische Infrastruktur",
-  "Kommunale Koordination",
+  "Koordination mit kommunalen Behörden",
   "Tragwerksplanung",
   "Budgetmanagement",
 ];
@@ -46,17 +46,17 @@ export default function AboutPage() {
         <h1 className="section-title">Über mich</h1>
         <div className={styles.body}>
           <p>
-            Ich bin <strong>Bauingenieur</strong> mit mehr als sieben Jahren praktischer Erfahrung in der Zusammenarbeit mit der <strong>Stadtverwaltung Mashhad</strong>. Als registriertes Mitglied der iranischen Organisation für Bauingenieurwesen habe ich mich im Laufe meiner beruflichen Tätigkeit vor allem auf die Leitung großer Bauprojekte im Wohnungsbau und in der Tragwerksplanung spezialisiert.
+            Als <strong>Bauingenieur</strong> verfüge ich über mehr als sieben Jahre Berufserfahrung in der Zusammenarbeit mit der <strong>Stadtverwaltung Mashhad</strong>. Als registriertes Mitglied der iranischen Organisation für Bauingenieurwesen habe ich mich insbesondere auf die Leitung großer Wohnungsbauprojekte und die Tragwerksplanung spezialisiert.
           </p>
           <p>
-            Mein Schwerpunkt liegt in der ganzheitlichen Leitung großer Wohnbauprojekte, einschließlich Planung und Ausführung von Stahl- und Betonkonstruktionen. Dabei stehen Termintreue, Budgeteinhaltung sowie hohe Qualitäts- und Sicherheitsstandards im Mittelpunkt.
+            Mein fachlicher Schwerpunkt liegt in der Leitung großer Wohnungsbauprojekte – von der Planung bis zur Ausführung von Stahl- und Betonkonstruktionen. Dabei lege ich besonderen Wert auf die Einhaltung von Terminen, Kostenrahmen sowie Qualitäts- und Sicherheitsstandards.
           </p>
           <p>
-            Aktuell suche ich neue Möglichkeiten der Zusammenarbeit mit privaten Bauunternehmen, Projektentwicklern oder öffentlichen Einrichtungen. Ob bei der Leitung großer Wohnbauprojekte oder bei bedeutenden Infrastrukturvorhaben – ich möchte meine praktische Erfahrung in ein engagiertes Team einbringen.
+            Ich suche neue berufliche Herausforderungen bei Bauunternehmen, Projektentwicklern oder öffentlichen Einrichtungen. Meine praktische Erfahrung im Wohnungs- und Infrastrukturbau möchte ich gezielt in anspruchsvolle Projekte und in die Zusammenarbeit mit interdisziplinären Teams einbringen.
           </p>
 
           {/* ── Education ───────────────────────────── */}
-          <h2>Ausbildung</h2>
+          <h2>Studium</h2>
           <p>
             🎓 <strong>Masterabschluss</strong> – Bauingenieurwesen
           </p>
@@ -70,7 +70,7 @@ export default function AboutPage() {
           </ul>
 
           {/* ── IT & Software Skills ────────────────── */}
-          <h2>Software und Werkzeuge</h2>
+          <h2>Softwarekenntnisse</h2>
           <ul className={styles.skills}>
             {itSkills.map((s) => (
               <li key={s} className={`tag ${styles.tagIt}`}>{s}</li>

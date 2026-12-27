@@ -16,7 +16,7 @@ export default function ContactPage() {
         <div className={styles.info}>
           <h1 className="section-title">Kontakt aufnehmen</h1>
           <p className="section-sub" style={{ marginTop: "0.75rem" }}>
-            Sie suchen Unterstützung bei Bau-, Infrastruktur- oder Entwicklungsprojekten? Ich freue mich auf Ihre Kontaktaufnahme.
+            Sie suchen einen erfahrenen Bauingenieur oder Projektleiter für Ihre Bau- oder Infrastrukturprojekte? Ich freue mich auf Ihre Kontaktaufnahme.
           </p>
           <a href={`mailto:${siteConfig.email}`} className={styles.email}>
             {siteConfig.email}

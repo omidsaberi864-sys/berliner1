@@ -15,7 +15,7 @@ export default function HomePage() {
           <p className={styles.eyebrow}>Portfolio</p>
           <h1 className={styles.headline}>Projektleiter</h1>
           <p className={styles.subTitle}>Bauingenieur</p>
-          <p className={styles.sub}>Über sieben Jahre Erfahrung in der Realisierung großer Bau- und Infrastrukturprojekte – vom Wohnungsbau bis zu städtischen U-Bahn-Systemen.</p>
+          <p className={styles.sub}>Über sieben Jahre Berufserfahrung in der Realisierung von Großprojekten im Hoch- und Infrastrukturbau – vom Wohnungsbau bis zum U-Bahn-Bau.</p>
           <div className={styles.heroCta}>
             <Link href="/de/projects" className="btn btn-primary">
               Projekte ansehen →
@@ -34,7 +34,7 @@ export default function HomePage() {
             <div className={styles.featuredHeader}>
               <div>
                 <h2 className="section-title">Ausgewählte Projekte</h2>
-                <p className="section-sub">Eine Auswahl meiner bisherigen Projekte.</p>
+                <p className="section-sub">Einblicke in meine bisherigen Bau- und Infrastrukturprojekte.</p>
               </div>
               <Link href="/de/projects" className={styles.viewAll}>
                 Alle Projekte →

@@ -56,7 +56,7 @@ export default function ContactForm({ locale = "en" }: { locale?: "en" | "de" })
           name="email"
           type="email"
           className={styles.input}
-          placeholder="you@example.com"
+          placeholder={locale === "de" ? "name@beispiel.de" : "you@example.com"}
           required
           disabled={state === "loading"}
         />
@@ -77,10 +77,10 @@ export default function ContactForm({ locale = "en" }: { locale?: "en" | "de" })
       </div>
 
       {state === "success" && (
-        <p className={styles.success}>{locale === "de" ? "✓ Nachricht gesendet – ich melde mich bald!" : "✓ Message sent — I'll be in touch soon!"}</p>
+        <p className={styles.success}>{locale === "de" ? "✓ Ihre Nachricht wurde gesendet. Vielen Dank für Ihre Kontaktaufnahme!" : "✓ Message sent — I'll be in touch soon!"}</p>
       )}
       {state === "error" && (
-        <p className={styles.error}>{locale === "de" ? "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut." : "Something went wrong. Please try again."}</p>
+        <p className={styles.error}>{locale === "de" ? "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut." : "Something went wrong. Please try again."}</p>
       )}
 
       <button

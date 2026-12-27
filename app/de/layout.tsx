@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     default: siteConfig.name,
     template: `%s | ${siteConfig.name}`,
   },
-  description: "Über 7 Jahre Erfahrung in der Realisierung großer Bau- und Infrastrukturprojekte.",
+  description: "Über sieben Jahre Berufserfahrung in der Realisierung von Großprojekten im Hoch- und Infrastrukturbau.",
   openGraph: {
     type: "website",
     locale: "de_DE",
