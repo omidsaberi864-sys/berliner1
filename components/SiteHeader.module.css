@@ -59,3 +59,24 @@
 .name:hover::after {
   width: 100%;
 }
+
+.languages {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid rgba(232,232,240,0.25);
+  border-radius: 8px;
+  background: rgba(10,10,15,0.85);
+}
+.languages a {
+  padding: 0.3rem 0.65rem;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.languages a[aria-current="page"] { background: var(--accent); color: white; }
+.languages a:focus-visible, .languages a:hover { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+@media (max-width: 440px) { .header { padding-inline: 1rem; } .name { font-size: 1.35rem; } }

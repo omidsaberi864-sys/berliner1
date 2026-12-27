@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { projects } from "@/data/projects";
 import ProjectCard from "@/components/ProjectCard";
-import styles from "./page.module.css";
+import styles from "@/app/projects/page.module.css";
 
 export const metadata: Metadata = {
+  alternates: { languages: { en: "https://www.berliner.ink/projects", de: "https://www.berliner.ink/de/projects" } },
   title: "Projects",
-  description: "A collection of projects I've built.",
+  description: "Selected construction and infrastructure projects.",
 };
 
 export default function ProjectsPage() {
@@ -14,7 +15,7 @@ export default function ProjectsPage() {
       <div className={styles.header}>
         <h1 className="section-title">Projects</h1>
         <p className="section-sub">
-          Things I&apos;ve built — from experiments to production apps.
+          Selected construction and infrastructure projects.
         </p>
       </div>
       <div className={styles.grid}>

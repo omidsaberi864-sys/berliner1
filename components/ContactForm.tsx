@@ -5,7 +5,7 @@ import styles from "./ContactForm.module.css";
 
 type FormState = "idle" | "loading" | "success" | "error";
 
-export default function ContactForm() {
+export default function ContactForm({ locale = "en" }: { locale?: "en" | "de" }) {
   const [state, setState] = useState<FormState>("idle");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -41,7 +41,7 @@ export default function ContactForm() {
           name="name"
           type="text"
           className={styles.input}
-          placeholder="Your name"
+          placeholder={locale === "de" ? "Ihr Name" : "Your name"}
           required
           disabled={state === "loading"}
         />
@@ -49,7 +49,7 @@ export default function ContactForm() {
 
       <div className={styles.field}>
         <label htmlFor="contact-email" className={styles.label}>
-          Email
+          {locale === "de" ? "E-Mail" : "Email"}
         </label>
         <input
           id="contact-email"
@@ -64,23 +64,23 @@ export default function ContactForm() {
 
       <div className={styles.field}>
         <label htmlFor="contact-message" className={styles.label}>
-          Message
+          {locale === "de" ? "Nachricht" : "Message"}
         </label>
         <textarea
           id="contact-message"
           name="message"
           className={styles.textarea}
-          placeholder="What's on your mind?"
+          placeholder={locale === "de" ? "Wie kann ich Ihnen helfen?" : "What's on your mind?"}
           required
           disabled={state === "loading"}
         />
       </div>
 
       {state === "success" && (
-        <p className={styles.success}>✓ Message sent — I'll be in touch soon!</p>
+        <p className={styles.success}>{locale === "de" ? "✓ Nachricht gesendet – ich melde mich bald!" : "✓ Message sent — I'll be in touch soon!"}</p>
       )}
       {state === "error" && (
-        <p className={styles.error}>Something went wrong. Please try again.</p>
+        <p className={styles.error}>{locale === "de" ? "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut." : "Something went wrong. Please try again."}</p>
       )}
 
       <button
@@ -88,7 +88,7 @@ export default function ContactForm() {
         className={`btn btn-primary ${styles.submit}`}
         disabled={state === "loading"}
       >
-        {state === "loading" ? "Sending…" : "Send Message →"}
+        {state === "loading" ? (locale === "de" ? "Wird gesendet…" : "Sending…") : (locale === "de" ? "Nachricht senden →" : "Send Message →")}
       </button>
     </form>
   );

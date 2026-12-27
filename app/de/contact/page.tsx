@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import { siteConfig } from "@/data/site";
-import styles from "./page.module.css";
+import styles from "@/app/contact/page.module.css";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Get in touch.",
+  alternates: { languages: { en: "https://www.berliner.ink/contact", de: "https://www.berliner.ink/de/contact" } },
+  title: "Kontakt",
+  description: "Kontakt aufnehmen.",
 };
 
 export default function ContactPage() {
@@ -13,16 +14,16 @@ export default function ContactPage() {
     <div className="container">
       <div className={styles.layout}>
         <div className={styles.info}>
-          <h1 className="section-title">Get in Touch</h1>
+          <h1 className="section-title">Kontakt aufnehmen</h1>
           <p className="section-sub" style={{ marginTop: "0.75rem" }}>
-            Looking to collaborate on construction, infrastructure, or development projects? I&apos;d love to connect.
+            Sie suchen Unterstützung bei Bau-, Infrastruktur- oder Entwicklungsprojekten? Ich freue mich auf Ihre Kontaktaufnahme.
           </p>
           <a href={`mailto:${siteConfig.email}`} className={styles.email}>
             {siteConfig.email}
           </a>
         </div>
         <div className={styles.formWrap}>
-          <ContactForm />
+          <ContactForm locale="de" />
         </div>
       </div>
     </div>
