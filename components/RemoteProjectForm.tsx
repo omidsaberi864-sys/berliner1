@@ -5,20 +5,20 @@ import { siteConfig } from "@/data/site";
 import styles from "./RemoteProjectForm.module.css";
 
 const services = [
-  { id: "autocad", en: "CAD drawings with AutoCAD", de: "CAD-Zeichnungen mit AutoCAD" },
-  { id: "revit", en: "BIM modelling with Revit", de: "BIM-Modellierung mit Revit" },
-  { id: "estimate", en: "Quantity take-off and cost estimation", de: "Mengenermittlung und Kostenschätzung" },
-  { id: "msproject", en: "Scheduling with MS Project", de: "Terminplanung mit MS Project" },
-  { id: "architecture", en: "Architectural design", de: "Architekturplanung" },
-  { id: "facade", en: "Facade design", de: "Fassadengestaltung" },
-  { id: "concrete", en: "Reinforced concrete structural calculations", de: "Tragwerksberechnung im Stahlbetonbau" },
-  { id: "steel", en: "Steel structural calculations", de: "Tragwerksberechnung im Stahlbau" },
+  { id: "autocad", en: "CAD drafting and construction drawings (AutoCAD)", de: "CAD-Bauzeichnungen und Detailpläne (AutoCAD)" },
+  { id: "revit", en: "BIM modelling and drawing production (Revit)", de: "BIM-Modellierung und Planerstellung (Revit)" },
+  { id: "estimate", en: "Quantity take-off and construction cost estimating", de: "Mengenermittlung und Baukostenschätzung" },
+  { id: "msproject", en: "Construction planning and scheduling (MS Project)", de: "Bauablauf- und Terminplanung (MS Project)" },
+  { id: "architecture", en: "Architectural design and drawings", de: "Architekturentwurf und Planerstellung" },
+  { id: "facade", en: "Architectural façade design", de: "Fassadenentwurf und -gestaltung" },
+  { id: "concrete", en: "Structural analysis and design – reinforced concrete", de: "Statische Berechnung und Bemessung im Stahlbetonbau" },
+  { id: "steel", en: "Structural analysis and design – steel structures", de: "Statische Berechnung und Bemessung im Stahlbau" },
 ] as const;
 
 const translations = {
   en: {
-    back: "Back to home", title: "Request a remote project",
-    intro: "Tell me what you need. I will review the scope and prepare an individual proposal for the cost and delivery schedule.",
+    back: "Back to home", title: "Request a project quote",
+    intro: "Request remote civil engineering and design services. I will review your project requirements and prepare a tailored quotation and delivery schedule.",
     select: "Required services", selectHelp: "Select one or more services.",
     noService: "Please select at least one service.",
     name: "Name / company", email: "Your email address", description: "Project description",
@@ -34,8 +34,8 @@ const translations = {
     subject: "Remote project inquiry", servicesLabel: "Services", deadlineLabel: "Preferred delivery date", unspecified: "To be agreed",
   },
   de: {
-    back: "Zur Startseite", title: "Remote-Projekt anfragen",
-    intro: "Beschreiben Sie Ihr Vorhaben. Ich prüfe den Leistungsumfang und erstelle Ihnen ein individuelles Angebot zu Kosten und Liefertermin.",
+    back: "Zur Startseite", title: "Projektanfrage stellen",
+    intro: "Fragen Sie Ingenieur- und Planungsleistungen zur ortsunabhängigen Bearbeitung an. Ich prüfe Ihre Projektanforderungen und erstelle Ihnen ein individuelles Angebot mit Kosten und Liefertermin.",
     select: "Gewünschte Leistungen", selectHelp: "Wählen Sie eine oder mehrere Leistungen aus.",
     noService: "Bitte wählen Sie mindestens eine Leistung aus.",
     name: "Name / Unternehmen", email: "Ihre E-Mail-Adresse", description: "Projektbeschreibung",

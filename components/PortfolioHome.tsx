@@ -13,7 +13,7 @@ const content = {
     contact: "Get in touch",
     about: "About me",
     cv: "Download CV (German)",
-    remote: "Request a remote project",
+    remote: "Request a project quote",
     portrait: "Professional portrait of Omid Saberi",
     stats: [
       ["7+", "Years of professional experience"],
@@ -38,7 +38,7 @@ const content = {
     contact: "Kontakt aufnehmen",
     about: "Über mich",
     cv: "Lebenslauf herunterladen",
-    remote: "Remote-Projekt anfragen",
+    remote: "Projektanfrage stellen",
     portrait: "Professionelles Porträt von Omid Saberi",
     stats: [
       ["7+", "Jahre Berufserfahrung"],
