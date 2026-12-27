@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import styles from "./page.module.css";
+import styles from "@/app/about/page.module.css";
 
 export const metadata: Metadata = {
+  alternates: { languages: { en: "https://www.berliner.ink/about", de: "https://www.berliner.ink/de/about" } },
   title: "About",
   description:
     "Civil Engineer with 7+ years of experience in mass housing and urban infrastructure.",

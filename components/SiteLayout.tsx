@@ -1,10 +1,8 @@
-import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { Playfair_Display } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
-import { siteConfig } from "@/data/site";
-import "./globals.css";
+import "@/app/globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans" });
 
@@ -14,29 +12,19 @@ const playfair = Playfair_Display({
   style: ["normal", "italic"],
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: siteConfig.name,
-    template: `%s | ${siteConfig.name}`,
-  },
-  description: siteConfig.description,
-  openGraph: {
-    type: "website",
-    siteName: siteConfig.name,
-  },
-};
-
-export default function RootLayout({
+export default function SiteLayout({
   children,
+  locale,
 }: {
   children: React.ReactNode;
+  locale: "en" | "de";
 }) {
   return (
-    <html lang="en" className={`${geist.variable} ${playfair.variable}`}>
+    <html lang={locale} className={`${geist.variable} ${playfair.variable}`}>
       <body>
-        <SiteHeader />
+        <SiteHeader locale={locale} />
         <main>{children}</main>
-        <Footer />
+        <Footer locale={locale} />
       </body>
     </html>
   );

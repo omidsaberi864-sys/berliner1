@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import { siteConfig } from "@/data/site";
-import styles from "./page.module.css";
+import styles from "@/app/contact/page.module.css";
 
 export const metadata: Metadata = {
+  alternates: { languages: { en: "https://www.berliner.ink/contact", de: "https://www.berliner.ink/de/contact" } },
   title: "Contact",
   description: "Get in touch.",
 };

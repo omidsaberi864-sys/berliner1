@@ -2,14 +2,14 @@ import Link from "next/link";
 import { siteConfig } from "@/data/site";
 import styles from "./Footer.module.css";
 
-export default function Footer() {
+export default function Footer({ locale = "en" }: { locale?: "en" | "de" }) {
   const year = new Date().getFullYear();
 
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
         <p className={styles.copy}>
-          &copy; {year} {siteConfig.name}. All rights reserved.
+          &copy; {year} {siteConfig.name}. {locale === "de" ? "Alle Rechte vorbehalten." : "All rights reserved."}
         </p>
         <div className={styles.socials}>
           {siteConfig.github && (
@@ -35,7 +35,7 @@ export default function Footer() {
             </Link>
           )}
           <Link href={`mailto:${siteConfig.email}`} className={styles.social}>
-            Email
+            {locale === "de" ? "E-Mail" : "Email"}
           </Link>
         </div>
       </div>

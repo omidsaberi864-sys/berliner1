@@ -1,8 +1,11 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import { featuredProjects } from "@/data/projects";
 import ProjectCard from "@/components/ProjectCard";
-import styles from "./page.module.css";
+import styles from "@/app/page.module.css";
+
+export const metadata: Metadata = { alternates: { languages: { en: "https://www.berliner.ink/", de: "https://www.berliner.ink/de" } } };
 
 export default function HomePage() {
   return (
