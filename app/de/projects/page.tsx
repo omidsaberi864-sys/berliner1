@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { projectsDe as projects } from "@/data/projects-de";
 import ProjectCard from "@/components/ProjectCard";
-import MetroGallery from "@/components/MetroGallery";
 import styles from "@/app/projects/page.module.css";
 
 export const metadata: Metadata = {
@@ -21,10 +20,9 @@ export default function ProjectsPage() {
       </div>
       <div className={styles.grid}>
         {projects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+          <ProjectCard key={project.id} project={project} locale="de" />
         ))}
       </div>
-      <MetroGallery locale="de" />
     </div>
   );
 }

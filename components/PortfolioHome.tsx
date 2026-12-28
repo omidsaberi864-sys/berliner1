@@ -110,7 +110,7 @@ export default function PortfolioHome({ locale }: { locale: "en" | "de" }) {
             <Link href={prefix + "/projects"}>{t.all} <span aria-hidden="true">→</span></Link>
           </div>
           <div className={styles.projectGrid}>
-            {projects.map((project) => <ProjectCard project={project} key={project.id} />)}
+            {projects.map((project) => <ProjectCard project={project} key={project.id} locale={locale} />)}
           </div>
         </div>
       </section>

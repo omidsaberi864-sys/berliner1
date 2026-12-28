@@ -1,11 +1,13 @@
 import Link from "next/link";
 import type { Project } from "@/lib/types";
 import styles from "./ProjectCard.module.css";
+import MetroGallery from "./MetroGallery";
 
-export default function ProjectCard({ project }: { project: Project }) {
+export default function ProjectCard({ project, locale = "en" }: { project: Project; locale?: "en" | "de" }) {
   return (
     <article className={styles.card}>
       <h3 className={styles.title}>{project.title}</h3>
+      {project.id === "mashhad-metro" && <MetroGallery locale={locale} />}
       <p className={styles.description}>{project.description}</p>
       {project.tags.length > 0 && (
         <div className={styles.tags}>

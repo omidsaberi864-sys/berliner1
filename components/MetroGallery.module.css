@@ -1,51 +1,77 @@
-.section {
-  padding-bottom: 4rem;
+.gallery { min-width: 0; }
+.preview {
+  width: 100%; display: block; position: relative; isolation: isolate;
+  overflow: hidden; border: 1px solid #496072; border-radius: 7px;
+  text-align: left; cursor: pointer; font: inherit; color: #fff;
+  background: #0c1e31; padding: 0; aspect-ratio: 2.35 / 1;
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
+.preview:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.tunnel {
+  position: absolute; inset: 0; overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(7,16,29,.22) 0%, rgba(13,26,41,.48) 63%, #101e2c 83%),
+    linear-gradient(90deg, rgba(9,19,29,.54), transparent, rgba(9,19,29,.40)),
+    url("/projects/mashhad-metro/03-Tunnel-lining.jpg") center 58% / cover;
 }
-.figure {
-  margin: 0;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  border-radius: 12px;
-  overflow: hidden;
+.rail {
+  position: absolute; bottom: 24%; left: 0; right: 0; height: 9%;
+  background: repeating-linear-gradient(90deg, #111d2a 0px, #111d2a 12px, #43505a 13px, #43505a 16px);
+  border-top: 2px solid #94a2ae; border-bottom: 2px solid #566a79;
 }
-.imageLink {
-  display: block;
+.train {
+  position: absolute; width: 164%; left: 0; bottom: 29%;
+  filter: drop-shadow(0 5px 7px rgba(0,0,0,.7)); will-change: transform;
+  animation: arrival 3s cubic-bezier(.18,.53,.32,1) both;
 }
-.image {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+.trainImage { width: 100%; height: auto; display: block; }
+.preview:hover .train { animation-name: arrival-hover; }
+@keyframes arrival { from { transform: translateX(-98%); } to { transform: translateX(-43%); } }
+@keyframes arrival-hover { from { transform: translateX(-98%); } to { transform: translateX(-43%); } }
+.vignette { position: absolute; inset: 0; background: linear-gradient(0deg,#08131f 0%,rgba(8,19,31,.65) 23%,transparent 48%); pointer-events: none; }
+.cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  position: absolute; inset: auto 0 0; padding: .72rem .86rem;
+  font-size: clamp(.76rem, 1.4vw, .95rem); font-weight: 650; line-height: 1.3;
 }
-.figure figcaption {
-  color: var(--text-muted);
-  padding: .75rem 1rem;
-  font-size: .9rem;
-  line-height: 1.5;
+.count { color: #d0b78d; white-space: nowrap; }
+.arrow { display: grid; place-items: center; min-width: 30px; height: 30px; border: 1px solid #d0b78d; color: #f6dfb9; border-radius: 50%; font-size: 1rem; }
+.preview:hover .arrow { background: #d0b78d; color: #102237; }
+.dialog {
+  padding: 0; border: 1px solid #3f5365; border-radius: 12px;
+  width: min(960px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px);
+  margin: auto; overflow: auto; color: #f7f8f9; background: #102237; overscroll-behavior: contain;
 }
-.credit {
-  margin-top: 1rem;
-  color: var(--text-muted);
-  font-size: .85rem;
+.dialog::backdrop { background: rgba(3,9,16,.85); backdrop-filter: blur(4px); }
+.panel { padding: clamp(.7rem,2.2vw,1.35rem); }
+.header { display: flex; align-items: center; justify-content: space-between; padding-bottom: .8rem; gap: 1rem; }
+.header h2 { font-size: clamp(1.05rem,2.5vw,1.5rem); font-weight: 650; color: #f7f8f9; margin: 0; }
+.close, .prev, .next {
+  display: grid; place-items: center; border: 1px solid rgba(255,255,255,.35); cursor: pointer;
+  background: rgba(8,19,31,.82); color: #fff; font: inherit; line-height: 1; border-radius: 50%;
 }
-.credit a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.imageLink:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: -3px;
-}
-@media (max-width: 900px) {
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+.close { flex-shrink: 0; width: 36px; height: 36px; font-size: 1.8rem; }
+.stage { position: relative; background: #07111c; border-radius: 6px; overflow: hidden; }
+.currentPhoto { width: 100%; height: min(58vh, 590px); object-fit: contain; display: block; }
+.prev, .next { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; font-size: 2rem; }
+.prev { left: 10px; } .next { right: 10px; }
+.close:hover, .prev:hover, .next:hover { background: #d0b78d; color: #102237; }
+.caption { display: flex; justify-content: space-between; gap: .75rem; margin: .65rem 0; font-size: .9rem; line-height: 1.4; color: #fff; }
+.caption span:last-child { white-space: nowrap; color: #d0b78d; font-variant-numeric: tabular-nums; }
+.thumbs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .45rem; }
+.thumb { min-width: 0; padding: 2px; border: 2px solid transparent; border-radius: 5px; background: none; cursor: pointer; opacity: .65; }
+.thumb[aria-current="true"] { border-color: #d0b78d; opacity: 1; }
+.thumb:hover { opacity: 1; }
+.thumb img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 2px; }
+.dialog button:focus-visible, .dialog a:focus-visible { outline: 2px solid #f2d1a0; outline-offset: 3px; }
+.credit { margin: .65rem 0 0; color: #b8c7d5; font-size: .75rem !important; line-height: 1.5; }
+.credit a { text-decoration: underline; color: #d0b78d; }
 @media (max-width: 600px) {
-  .grid { grid-template-columns: 1fr; }
+  .preview { aspect-ratio: 2.25 / 1; }
+  .currentPhoto { height: auto; max-height: 58vh; }
+  .prev, .next { width: 34px; height: 34px; }
+  .thumbs { gap: .2rem; }
+  .thumb { padding: 1px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .train, .preview:hover .train { animation: none; transform: translateX(-43%); }
 }
