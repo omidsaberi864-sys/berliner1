@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { projects } from "@/data/projects";
 import ProjectCard from "@/components/ProjectCard";
+import MetroGallery from "@/components/MetroGallery";
 import styles from "@/app/projects/page.module.css";
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ export default function ProjectsPage() {
           <ProjectCard key={project.id} project={project} />
         ))}
       </div>
+      <MetroGallery locale="en" />
     </div>
   );
 }

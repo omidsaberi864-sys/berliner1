@@ -11,7 +11,7 @@ export const projects: Project[] = [
   },
   {
     id: "mashhad-metro",
-    title: "Mashhad Metro Lines 3 & 4",
+    title: "Mashhad Metro Lines 2 & 3",
     description:
       "Construction Supervisor for urban metro infrastructure in one of Iran's busiest cities. Responsible for quality control, safety compliance, and on-site coordination across complex underground and elevated sections in a live urban environment.",
     tags: ["Urban Infrastructure", "Metro Systems", "Quality Control", "Civil Supervision"],

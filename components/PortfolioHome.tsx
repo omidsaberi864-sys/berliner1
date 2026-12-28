@@ -18,7 +18,7 @@ const content = {
     stats: [
       ["7+", "Years of professional experience"],
       ["3,700", "Residential units — Golbahar project"],
-      ["3 & 4", "Mashhad Metro lines"],
+      ["2 & 3", "Mashhad Metro lines"],
     ],
     expertise: "Core expertise",
     strengths: [
@@ -43,7 +43,7 @@ const content = {
     stats: [
       ["7+", "Jahre Berufserfahrung"],
       ["3.700", "Wohneinheiten – Projekt Golbahar"],
-      ["3 & 4", "Metrolinien in Mashhad"],
+      ["2 & 3", "Metrolinien in Mashhad"],
     ],
     expertise: "Fachkompetenzen",
     strengths: [

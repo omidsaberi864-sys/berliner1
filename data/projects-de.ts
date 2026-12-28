@@ -10,7 +10,7 @@ export const projectsDe: Project[] = [
   },
   {
     id: "mashhad-metro",
-    title: "Metro Mashhad – Linien 3 und 4",
+    title: "Metro Mashhad – Linien 2 und 3",
     description: "Bauüberwachung bei einem städtischen U-Bahn-Projekt in einer der verkehrsreichsten Städte Irans. Verantwortlich für die Qualitätskontrolle, die Einhaltung der Arbeitsschutzvorschriften und die Baustellenkoordination an komplexen unter- und oberirdischen Streckenabschnitten unter laufenden städtischen Verkehrsbedingungen.",
     tags: ["Städtische Infrastruktur", "U-Bahn-Systeme", "Qualitätskontrolle", "Bauüberwachung"],
     featured: true,
